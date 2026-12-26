@@ -1,0 +1,6 @@
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+/qkd_parameters.xlsx
+/e91_qkd_parameters.xlsx
